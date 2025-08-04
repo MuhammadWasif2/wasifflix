@@ -1,0 +1,334 @@
+
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+  @import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@800&display=swap');
+
+.main{
+    background-image: url("Assets/Images/bg.jpg");
+    height: 70vh;
+    width:auto; 
+    position: relative;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1350px, 100vw);
+}
+body{
+    background-color: black;
+}
+.main .box{
+    /* height: 70vh; */
+    height: -webkit-fill-available;
+    width: 100%;
+    opacity: 0.54;
+    background-color: black;
+    position: absolute;
+    top: 0;
+
+}
+nav{
+    max-width: 75vw;
+    margin: auto;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    height: 100px;
+}
+nav img{
+    width: 270px;
+    position: relative;
+    z-index: 1;
+    background: transparent;
+    margin-top: 20px;
+}
+nav button{
+    position: relative;
+    z-index: 1;
+}
+.movies{
+    height: calc(100% - 100px);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    font-family: 'Martel Sans', sans-serif;
+    gap: 33px;
+    padding: 30px;
+
+}
+.movies> :nth-child(1){
+    font-weight: bolder;
+    font-size: 40px;
+    text-align: center;
+    
+}
+.movies> :nth-child(2){
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+.movies> :nth-child(3){
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+.line{
+    background-color: rgb(42, 40, 40);
+    height: 8px;
+}
+.btn{
+    padding: 3px 8px;
+    font-weight: bold;
+    background-color: rgba(248, 243, 243, 0.021);
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 400;
+
+}
+.redb{
+    background-color: rgb(229, 9, 20);
+    color: white;
+
+}
+.redbs{
+    padding: 9px 24px;
+    /* font-size: 25px; */
+    padding: 0.75rem 1.5rem ;
+    font-size: 1.5rem;
+    font-weight: 500;
+    /* border-radius: 4px; */
+    border-radius: 0.25rem;
+    font-weight: 550;
+}
+.main input{
+
+     padding: 20px 101px 8px 14px;
+    /* padding: 1.5rem 3rem 1rem 0.5rem; */
+    /* font-size: 17px; */
+    /* font-weight: 550; */
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 1 px solid  rgba(242, 237, 237, 0.5);
+    color: white;
+    
+    font-size: 20px;
+}
+
+.info-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.first{
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    align-items: center;
+    margin: auto;
+    color: white;
+    justify-content: center;
+    
+}
+
+.secimg{
+    position: relative;
+    
+
+}
+.secimg img{
+    width: 660px;
+    position: relative;
+    z-index: 10;
+    
+    
+}
+.secimg video{
+    position: absolute;
+    /* top: 103px; */
+    top: 135px;
+    /* right: 94px; */
+    right: 90px;
+    width: 483px;
+}
+
+    
+
+    section.first>div{
+        display: flex;
+        flex-direction: column;
+        padding: 34px 0px;
+    }
+    section.first > div :nth-child(1){
+        font-size: 48px; ;
+        font-weight: bolder;
+    }
+    section.first>div :nth-child(2){
+        font-size: 24px;
+        /* font-weight: bolder; */
+
+    }
+    .boxfaq svg{
+        filter: invert(1);
+    }
+    
+    .boxfaq:hover {
+        background-color: #414141;
+        color: white;}
+
+    .boxfaq{
+        display: flex;
+    margin-top: 0px;
+        color: white;
+        padding: 24px;
+        max-width: 60vw;
+        margin: 15px auto;
+        justify-content: space-between;
+        transition: all 0.2s ease-out;
+        cursor: pointer;
+        font-size: 24px;
+        background-color: #2d2d2d;
+    
+     
+    }
+    .faq h1{
+        color: white;
+        font-size: 48px;
+        text-align: center;
+
+    }
+    footer{
+        color: white;
+        max-width: 60vw;
+        margin: auto;
+        padding: 14px;
+    }
+    footer .question{
+        padding: 34px 0;
+      
+    }
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+.footer a{
+   font-size: 14px;
+    color: white;
+
+}
+.footer-item{
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+@media screen and
+( max-width: 1300px) {
+
+    .first{
+        flex-wrap: wrap;
+    }
+}
+     @media screen and
+( max-width: 1300px) {
+
+    .footer{
+        display: grid;
+        grid-template-columns: 1fr 1fr ;
+        gap: 25px;
+    
+
+    } 
+     .main{
+        /* width: fit-content; */
+        height: auto;
+    
+    width:auto; 
+    position: relative;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1350px, 100vw);
+  
+
+     }
+
+@media screen and (max-width: 660px) {
+    
+
+    .secimg img{
+        width: 360px;
+        position: relative;
+        z-index: 10;
+        
+        
+    }
+    .secimg video{
+        position: absolute;
+        /* top: 103px; */
+        top: 84px;
+        /* right: 94px; */
+        right: 46px;
+        width: 218px;
+    }
+
+    .movies> :nth-child(1){
+        /* font-weight: bolder; */
+        font-size: 23px;
+        /* text-align: center;} */
+    }
+    .movies> :nth-child(2){
+        font-size: 18px;
+    }
+    .movies> :nth-child(3){
+        font-size: 18px;
+    }
+
+    nav{
+        max-width: 1000vw;
+
+    }
+
+    /* .nav img{
+        height: 90px;
+    } */
+
+    .info-button{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .faq h1{
+        text-align: center;
+        font-size: 32px;
+    }
+    footer{
+        max-width: 90vw;
+    }
+
+    /* .main{
+        width: fit-content;
+
+        height: auto;
+    }
+
+}
+.main .box{
+    top: auto;
+}
+.line{
+    background-color: rgb(42, 40, 40);
+    height: 8px;
+} */
+}
+
+}

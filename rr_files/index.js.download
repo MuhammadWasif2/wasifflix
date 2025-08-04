@@ -1,0 +1,39 @@
+
+let arr =[1, 2, 3, 4]
+let arr1 =[5 ,6 ,7 ,8]
+let arr2 =[9 ,10 , 11 ,12]
+// arr[1] = 566;
+console.log(arr)
+
+// // changing array in tp string
+// console.log(arr.toString())
+
+// // join method
+// console.log(arr.join(" or "))
+
+// console.log(arr.pop())
+
+// console.log(arr)
+
+// //push method to much use for adding elemnts
+// arr.push("100");
+
+// //shft method reomve first elemnt
+
+// console.log(arr.shift())
+
+// //unshift metohd add elemnt on first index
+// console.log(arr.unshift("jack"))
+
+// //delte 
+// delete arr[2];
+
+//concatination
+
+total_Array = arr1.concat(arr, arr2)
+console.log(total_Array)
+
+//Slice method used to remove the element
+
+arr.splice(1, 3);
+console.log(arr)
